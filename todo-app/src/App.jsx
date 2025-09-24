@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <h1>My To-Do App</h1>
+      <h1>My To-Do List</h1>
       <TaskForm onAdd={handleAdd} />
       
       {/* Progress Bar */}
